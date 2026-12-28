@@ -129,7 +129,7 @@ Agile / Scrum           ██████████████████�
 
 ```
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  🟢 CURRENT  ·  Jan 2024 — Present
+  🟢 CURRENT  ·  Aug 2023 — Present
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
   🏦  BFS Analyst — Aspire Systems Pvt Ltd | Chennai
 
